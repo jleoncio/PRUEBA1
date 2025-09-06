@@ -1,0 +1,10 @@
+.pagos{
+    height: 80px;
+    width: 300px;
+    background-color: rgb(224, 241, 255);
+    display: flex;
+    align-items: center;
+    margin-left:30px ;
+    border-radius: 15px;
+    
+}

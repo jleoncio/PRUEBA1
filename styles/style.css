@@ -1,0 +1,98 @@
+*{
+    font-family: arial;
+}
+
+body{
+    background: url(/images/pattern-background-desktop.svg);
+    background-color: rgb(199, 233, 255);
+    background-repeat: no-repeat;
+    display: flex;
+    background-size: contain;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 15px;
+}
+
+.carta{
+    background: white;
+    width: 360px;
+    height:550px;
+    border-radius: 20px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.img{
+    width: 360px;
+    background-position: center;
+}
+
+.titulo{
+    font-size: 20px;
+    font-weight: 900;
+    color: darkblue ;
+}   
+
+.parrafo{
+    width: 300px;
+    padding-left: 10px;
+    color: #555;
+    line-height: 2;
+    font-size: 13px;
+}
+
+.pagos{
+    height: 80px;
+    width: 300px;
+    background-color: rgb(224, 241, 255);
+    display: flex;
+    align-items: center;
+    margin-left:15px ;
+    border-radius: 15px;
+    
+}
+
+.pagos img{
+    padding: 10px;
+    margin-right: 10px;
+}
+.texto{
+    display: flex;
+    flex-direction: column;
+}
+.texto span:nth-child(1){
+    font-weight: 900;
+    font-size: 12px; 
+    margin: 5px;
+}
+.texto span:nth-child(2){
+    font-size: 13px;
+    display: flex;
+    padding: 5px;
+}
+
+.money{
+    font-size: 15px;
+    font-weight: 100;
+}
+
+.change{
+    font-size: 15px;
+    margin-left: 55px;
+}
+
+.boton button{
+    color: white;
+    font-size: 20px;
+    width: 300px;
+    height: 40px;
+    align-items: center;
+    margin-top: 16px ;
+    background-color: rgb(97, 97, 255);
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px 0 rgb(197, 189, 189);
+}
+
+.cancelar{
+    margin: 30px;
+}
